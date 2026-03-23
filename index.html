@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Student Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<body>
+  <div id="loginDiv">
+    <h2>Login / Signup</h2>
+    <input type="text" id="username" placeholder="Username">
+    <button onclick="login()">Enter</button>
+  </div>
+
+  <div id="dashboard" style="display:none;">
+    <h1 id="welcome">Welcome!</h1>
+
+    <!-- To-Do -->
+    <div id="todoDiv">
+      <h2>Tasks</h2>
+      <input type="text" id="taskInput" placeholder="New task">
+      <button onclick="addTask()">Add</button>
+      <ul id="taskList"></ul>
+    </div>
+
+    <!-- Calendar -->
+    <div id="calendarDiv">
+      <h2>My Schedule</h2>
+      <input type="date" id="dateInput">
+      <input type="text" id="eventInput" placeholder="Event">
+      <button onclick="addEvent()">Add Event</button>
+      <ul id="eventList"></ul>
+    </div>
+
+    <!-- Weather -->
+    <div id="weatherDiv">
+      <h2>Weather</h2>
+      <input type="text" id="cityInput" placeholder="Enter city">
+      <button onclick="getWeather()">Check</button>
+      <p id="weatherResult"></p>
+    </div>
+  </div>
+<div id="dashboard">
+  
+
+  <!-- Calendar / Schedule -->
+  <div id="calendarDiv">
+    <h3>My Study Schedule</h3>
+    <table id="calendar">
+      <tr>
+        <th>Day</th>
+        <th>Subject</th>
+        <th>Time</th>
+      </tr>
+    </table>
+    <input type="text" id="dayInput" placeholder="Day">
+    <input type="text" id="subjectInput" placeholder="Subject">
+    <input type="text" id="timeInput" placeholder="Time">
+    <button onclick="addSchedule()">Add</button>
+  </div>
+
+  <!-- Optional: display user tasks + weather -->
+</div>
+  <script src="script.js"></script>
+</body>

@@ -1,0 +1,150 @@
+/* ===== Global ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  color: #2f4f4f;
+}
+
+/* ===== Container Dashboard ===== */
+#dashboard {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== Login ===== */
+#loginDiv {
+  margin-bottom: 20px;
+}
+
+#loginDiv input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+
+#loginDiv button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #2f4f4f;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#loginDiv button:hover {
+  background: #1e3636;
+}
+
+/* ===== To-Do List ===== */
+#taskList li {
+  list-style: none;
+  background: #e0f7fa;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#taskList button {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#taskList button:hover {
+  background: #d32f2f;
+}
+
+/* ===== Calendar ===== */
+#calendarDiv, #weatherDiv {
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff3e0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#calendarDiv input, #calendarDiv button,
+#weatherDiv input, #weatherDiv button {
+  padding: 8px;
+  margin: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#eventList li {
+  background: #fff;
+  padding: 6px;
+  margin: 5px 0;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#eventList button {
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+#eventList button:hover {
+  background: #d32f2f;
+}
+
+/* ===== Weather ===== */
+#weatherDiv p {
+  font-weight: bold;
+  color: #00796b;
+  margin-top: 10px;
+}
+
+/* ===== Calendar Table ===== */
+#calendar table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+#calendar th, #calendar td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+#calendar th {
+  background: #b2dfdb;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  #calendar table, #calendar th, #calendar td {
+    display: block;
+    width: 100%;
+  }
+
+  #calendar th {
+    text-align: left;
+  }
+}
